@@ -1,0 +1,5 @@
+{
+  "name": "IntelliResume Pro",
+  "description": "An AI-powered resume generation system that creates customized, ATS-friendly resumes with real-time job description matching and optimization.",
+  "requestFramePermissions": []
+}
